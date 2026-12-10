@@ -1,0 +1,7 @@
+29/10/26
+
+in tokenization, cls and sep tokens are also generated
+
+Eg, python learning has token generated [555,666], so now cls is added in front and sep at the end [111,555,666,234] to identify if the sentence is positive or negative.
+cls stands for classification
+sep means separate token.

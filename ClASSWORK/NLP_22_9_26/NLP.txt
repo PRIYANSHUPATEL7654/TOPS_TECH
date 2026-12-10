@@ -6,7 +6,7 @@ Pipeline :
     Text Preprocessing : All the special characters, extra space are removed in this.
     Tokenization : Sentence converted into tokens. Eg, [i] [am]....
     Stop Word Removal : Unnecesaary words are removed in this like the grammatical words.
-    Lemmitization/Steaming : In steaming, it forcefully removes the last 2-3 letters from the word. Here it is done to get the root word eg, learning -> learn but here in some words it might not work properly eg, learnings-> learni, which makes no sense so this problem is solved by lemmitization where it uses its dictionary to get the root word instead of removing fixed number of letters.
+    Lemmitization/Stemming : In steaming, it forcefully removes the last 2-3 letters from the word. Here it is done to get the root word eg, learning -> learn but here in some words it might not work properly eg, learnings-> learni, which makes no sense so this problem is solved by lemmitization where it uses its dictionary to get the root word instead of removing fixed number of letters.
     Feature Extraction : Converting texts into numbers using word2vac, fasttext.
     Ai branch selection (DL/ML)
     Result
@@ -21,11 +21,17 @@ Sentence : I love python
            Love python
 3 trigram : I love python
 
-TF : Term Frequency
-IDF : Inverse Document Frequency 
-TF - IDF decides importance of a word in a sentence.
+TF : Term Frequency : It tells how frequent a word occurse in a document.
+IDF : Inverse Document Frequency : It tells how common is a word along all the provided documents.
+TF-IDF decides importance of a word in a sentence.
 
-25th friday - sql mock
-26th saturday - dl mock
-28th monday - python mock
-30th wednesday - agentic ai mock
+22/10/26
+Refer to NLP word file for whole nlp theories.
+
+Diwali project : 
+1 agent build : using crewai, minimum 5 agents to be built.
+    rate limit, nginx, firebase(authentication & authorization)
+    frontend : react js
+               login/signup with google auth -> sign in with gmail (using firebase) and 
+               homepage(dashboard) 
+    backend : python/fastapi
