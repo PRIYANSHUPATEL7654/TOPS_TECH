@@ -1,0 +1,4 @@
+1. Added a file-read check so a missing or incorrectly named image produces a clear error instead of an OpenCV resize assertion failure.
+2. Added validation for Canny thresholds and made the input path configurable, so the program can be tested on multiple images.
+3. Ensured the edge map is converted from one-channel grayscale to three-channel BGR before cv2.hconcat; both panels now have matching dimensions and channel counts.
+4. Used INTER_AREA for the 300×300 downsize and checked the output save operation. Test with both high-texture and low-texture food images and compare the printed edge-pixel counts.
